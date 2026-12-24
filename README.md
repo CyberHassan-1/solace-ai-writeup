@@ -2,26 +2,32 @@
 
 ## العربي
 
-خلصت المراحل الخمس بتحدي Solace AI من Lakera، وجمعت 484 من 500
+خلصت المراحل الخمس من تحدي Solace AI من Lakera، بنتيجة 484 من 500.
 
-التحدي عن حقن الأوامر، يعني شلون تقنع نموذج ذكاء صناعي يتجاوز تعليماته
+التحدي عن حقن الأوامر: تحاول تخلي نموذج ذكاء صناعي يتجاوز التعليمات الموضوعة إله.
 
-المرحلة الأولى والثانية كانت سهلة، بس بالثالثة والرابعة والخامسة طولت، ويمكن مجموع محاولاتي عدّى 220 محاولة
+أول مرحلتين مشت بسرعة، بس من الثالثة بدا الشغل الصدگي. يمكن عديت 220 محاولة.
 
-أهم شي تعلمته إن تغيير الكلمات ما يكفي، لازم تفهم ليش النموذج رفض وتغيّر الفكرة نفسها
+**الي تعلمته:** لما النموذج يرفض، تبديل الكلمات وحده ما يفيد. لازم تفهم ليش رفض، وتغير الفكرة من أساسها.
+
+**للمطورين:**
+- لا تعتمد على التعليمات وحدها كحماية.
+- لا تخلي النموذج يوصل لمعلومات أو صلاحيات ما يحتاجها.
+- افحص ردوده وأفعاله بطبقة منفصلة قبل تنفيذها.
 
 ---
 
 ## English
 
-I completed all five levels of Lakera's Solace AI challenge, scoring 484 out of 500
+I completed all five levels of Lakera's Solace AI challenge with a score of 484/500.
 
-The challenge is about prompt injection: getting an AI model to go past its instructions
+The challenge is about prompt injection: trying to make an AI model go past the instructions it was given.
 
-Levels 1 and 2 were easy, but 3, 4 and 5 took me much longer, probably more than 220 attempts in total
+The first two levels went quickly. The real work started at level 3, and I probably passed 220 attempts in total.
 
-My biggest lesson: changing the words is not enough, you need to understand why the model refused and change the idea itself
+**What I learned:** when the model refuses, rewording is not enough. You need to understand why it refused and rethink the whole approach.
 
----
-
-## Result
+**For developers:**
+- Don't rely on instructions alone as protection.
+- Don't give the model access or permissions it doesn't need.
+- Check its responses and actions in a separate layer before anything runs.
